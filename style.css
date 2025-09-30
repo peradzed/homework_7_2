@@ -10,3 +10,43 @@ body {
   height: 100vh;
   background-color: antiquewhite;
 }
+
+/* არტიკლი და ADS ისედაც ჩაჯდა და მგონი აღარ სჭირდება გასტილვა */
+.container {
+  display: grid;
+  grid-template-columns: 200px 400px 250px;
+  grid-template-rows: 100px 250px 250px 100px;
+  background-color: rgb(197, 197, 197);
+  border: 1px solid rgb(145, 145, 145);
+  font-size: 20px;
+  gap: 10px;
+  padding: 20px;
+}
+
+.grid-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgb(145, 145, 145);
+  background-color: white;
+}
+
+.header {
+  grid-column-start: 1;
+  grid-column-end: 4;
+}
+
+.main {
+  grid-column-start: 2;
+  grid-column-end: 4;
+}
+
+.sidebar {
+  grid-row-start: 2;
+  grid-row-end: 4;
+}
+
+.footer {
+  grid-column-start: 1;
+  grid-column-end: 4;
+}
